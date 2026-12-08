@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic[email]
+pydantic-settings
+PyJWT[crypto]
+pwdlib[argon2]
+slowapi
+supabase
+nh3
+python-dotenv
+python-multipart
+pytest
+httpx

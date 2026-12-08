@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="iso-left" x1="8" y1="16" x2="32" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="iso-right" x1="32" y1="26" x2="56" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1E40AF" />
+    </linearGradient>
+    <linearGradient id="iso-top" x1="14" y1="6" x2="50" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9" />
+      <stop offset="55%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+  <!-- 3D Isometric Shield/Cube Base -->
+  <path d="M32 6L54 17.5V35.5C54 46.8 44.2 55.2 32 59C19.8 55.2 10 46.8 10 35.5V17.5L32 6Z" fill="#1E3A8A" />
+  <path d="M32 6L54 17.5L32 29L10 17.5L32 6Z" fill="url(#iso-top)" />
+  <path d="M10 17.5L32 29V59C19.8 55.2 10 46.8 10 35.5V17.5Z" fill="url(#iso-left)" />
+  <path d="M54 17.5L32 29V59C44.2 55.2 54 46.8 54 35.5V17.5Z" fill="url(#iso-right)" />
+  <!-- Specular Bevel Edges -->
+  <path d="M10 17.5L32 29L54 17.5" stroke="#BAE6FD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 29V58" stroke="#93C5FD" stroke-width="1.4" stroke-opacity="0.7" />
+  <!-- Floating White Inner Academic Crest -->
+  <path d="M32 13.5L21.5 18.8L32 24.1L42.5 18.8L32 13.5Z" fill="#FFFFFF" fill-opacity="0.96" />
+  <path d="M24.5 34.5L32 38.5L39.5 34.5V41C39.5 43.2 36.1 45.4 32 45.4C27.9 45.4 24.5 43.2 24.5 41V34.5Z" fill="#FFFFFF" fill-opacity="0.92" />
+</svg>
